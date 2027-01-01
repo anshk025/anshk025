@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-labelledby="title">
+  <title id="title">Ansh Kumar · Systems and AI security</title>
+  <defs>
+    <linearGradient id="ink"><stop stop-color="#12131c"/><stop offset="1" stop-color="#210f1c"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#ff426a" stop-opacity="0"/><stop offset=".34" stop-color="#ff426a"/><stop offset=".8" stop-color="#ff998a"/><stop offset="1" stop-color="#fc3869"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#fbb2bd" opacity=".22"/></pattern>
+  </defs>
+  <rect width="960" height="224" rx="16" fill="url(#ink)"/>
+  <rect x="490" width="470" height="224" rx="16" fill="url(#dots)"/>
+  <g stroke="url(#line)" fill="none" stroke-width="1.45">
+    <path d="M490 120 C600 122 607 -30 716 105 S850 245 968 42" opacity="0.29"/>
+    <path d="M490 122 C600 124 607 -24 716 107 S850 235 968 47" opacity="0.38"/>
+    <path d="M490 124 C600 126 607 -18 716 109 S850 225 968 52" opacity="0.47"/>
+    <path d="M490 126 C600 128 607 -12 716 111 S850 215 968 57" opacity="0.56"/>
+    <path d="M490 128 C600 130 607 -6 716 113 S850 205 968 62" opacity="0.64"/>
+    <path d="M490 130 C600 132 607 0 716 115 S850 195 968 67" opacity="0.72"/>
+    <path d="M490 132 C600 134 607 6 716 117 S850 185 968 72" opacity="0.78"/>
+    <path d="M490 134 C600 136 607 12 716 119 S850 175 968 77" opacity="0.85"/>
+    <path d="M490 136 C600 138 607 18 716 121 S850 165 968 82" opacity="0.90"/>
+    <path d="M490 138 C600 140 607 24 716 123 S850 155 968 87" opacity="0.94"/>
+    <path d="M490 140 C600 142 607 30 716 125 S850 145 968 92" opacity="0.97"/>
+    <path d="M490 142 C600 144 607 36 716 127 S850 135 968 97" opacity="0.98"/>
+    <path d="M490 144 C600 146 607 42 716 129 S850 125 968 102" opacity="0.99"/>
+    <path d="M490 146 C600 148 607 48 716 131 S850 115 968 107" opacity="0.98"/>
+    <path d="M490 148 C600 150 607 54 716 133 S850 105 968 112" opacity="0.97"/>
+    <path d="M490 150 C600 152 607 60 716 135 S850 95 968 117" opacity="0.94"/>
+    <path d="M490 152 C600 154 607 66 716 137 S850 85 968 122" opacity="0.90"/>
+    <path d="M490 154 C600 156 607 72 716 139 S850 75 968 127" opacity="0.85"/>
+    <path d="M490 156 C600 158 607 78 716 141 S850 65 968 132" opacity="0.78"/>
+    <path d="M490 158 C600 160 607 84 716 143 S850 55 968 137" opacity="0.72"/>
+    <path d="M490 160 C600 162 607 90 716 145 S850 45 968 142" opacity="0.64"/>
+    <path d="M490 162 C600 164 607 96 716 147 S850 35 968 147" opacity="0.56"/>
+    <path d="M490 164 C600 166 607 102 716 149 S850 25 968 152" opacity="0.47"/>
+    <path d="M490 166 C600 168 607 108 716 151 S850 15 968 157" opacity="0.38"/>
+    <path d="M490 168 C600 170 607 114 716 153 S850 5 968 162" opacity="0.29"/>
+  </g>
+  <path stroke="#ff5377" stroke-width="4" d="M50 48h48"/>
+  <text x="46" y="121" font-size="65" font-weight="700" letter-spacing="-2" font-family="DejaVu Sans,Arial,sans-serif" fill="#fff9fa">Ansh Kumar</text>
+  <text x="50" y="169" fill="#ff9daf" font-family="DejaVu Sans Mono,monospace" font-size="23">Systems &amp; AI security</text>
+</svg>
